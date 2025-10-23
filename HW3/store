@@ -1,0 +1,15 @@
+//test
+            // int count = 0;
+            // for (Map.Entry<String, ArrayList<Double>> entry : stock.entrySet()) {
+            //     count += 1;
+            //     if(count > 5){break;}
+            //     String key = entry.getKey();
+            //     ArrayList<Double> values = entry.getValue();
+    
+            //     System.out.println("Key: " + key);
+            //     System.out.println("Values:");
+            //     for (Double value : values) {
+            //         System.out.println(value);
+            //     }
+            //     System.out.println();
+            // }
